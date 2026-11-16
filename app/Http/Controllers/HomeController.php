@@ -110,11 +110,18 @@ class HomeController extends Controller
      * Halaman Detail Informasi Yayasan
      * Sequence Diagram: "Memilih menu informasi" -> "Menampilkan detail informasi"
      */
-    public function informasi(): View
-    {
-        $yayasan = Yayasan::first();
-        $units = UnitPendidikan::with(['siswa', 'guru', 'admin'])->get();
+   public function informasi(): View
+{
+    $yayasan = Yayasan::first() ?? new Yayasan([
+        'nama_yayasan' => 'Yayasan Pendidikan Islam Al-Hikmah (YASPIA) Grobogan',
+        'alamat' => 'Jl. Raya Grobogan - Purwodadi No. 45, Kab. Grobogan, Jawa Tengah',
+        'email' => 'sekretariat@yaspia-grobogan.sch.id',
+        'no_telepon' => '(0292) 421589',
+        'deskripsi' => 'Mencetak generasi qurani berakhlak mulia dan berdaya saing global.',
+    ]);
 
-        return view('pengunjung.informasi', compact('yayasan', 'units'));
-    }
+    $units = UnitPendidikan::with(['siswa', 'guru', 'admin'])->get();
+
+    return view('pengunjung.informasi', compact('yayasan', 'units'));
+}
 }

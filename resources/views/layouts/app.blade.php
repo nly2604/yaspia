@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>@yield('title', 'Yayasan YASPIA Grobogan - Modul Manajemen Siswa')</title>
+    <title>@yield('title', 'Yayasan YASPIA - Modul Manajemen Siswa')</title>
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -66,12 +66,13 @@
             <div class="flex justify-between items-center h-20">
                 <!-- Brand / Logo -->
                 <a href="{{ route('home') }}" class="flex items-center space-x-3 group">
-                    <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-yaspia-700 to-yaspia-900 flex items-center justify-center text-white text-2xl shadow-md group-hover:scale-105 transition-transform duration-200">
-                        <i class="fa-solid fa-graduation-cap"></i>
+                    <div class="w-12 h-12 flex items-center justify-center">
+                      <img src="{{ asset('images/logo-yaspia.png') }}" alt="Logo YASPIA"
+                        class="w-full h-full object-contain">
                     </div>
                     <div>
                         <div class="text-xl font-extrabold tracking-tight text-yaspia-900 flex items-center gap-2">
-                            <span>YASPIA GROBOGAN</span>
+                            <span>YASPIA </span>
                             <span class="text-[10px] uppercase font-bold tracking-wider bg-yaspia-100 text-yaspia-800 px-2 py-0.5 rounded-full border border-yaspia-200">Yayasan</span>
                         </div>
                         <p class="text-xs text-gray-500 font-medium">Modul Manajemen Data Diri & Siswa Terpadu</p>
@@ -193,7 +194,7 @@
                         <span class="text-lg font-bold tracking-tight">YAYASAN YASPIA GROBOGAN</span>
                     </div>
                     <p class="text-gray-300 text-sm leading-relaxed max-w-md">
-                        Sistem Informasi Manajemen Data Diri & Kesiswaan Yayasan Pendidikan Islam Al-Hikmah (YASPIA) Grobogan. Mengelola integrasi data siswa, tenaga pendidik, dan unit pendidikan MI, MTs, dan MA secara terpadu.
+                        Sistem Informasi Manajemen Data Diri & Kesiswaan Yayasan Pejuang Islam Abdurrohman Ganjur (YASPIA) Grobogan. Mengelola integrasi data siswa, tenaga pendidik, dan unit pendidikan MI, MTs, dan MA secara terpadu.
                     </p>
                     <div class="flex space-x-3 text-yaspia-300 text-base">
                         <span class="w-8 h-8 rounded-full bg-yaspia-900 border border-yaspia-800 flex items-center justify-center hover:bg-yaspia-800 transition"><i class="fa-brands fa-facebook-f"></i></span>

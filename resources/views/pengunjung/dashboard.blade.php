@@ -14,7 +14,7 @@
                     <span>Modul Manajemen Siswa & Data Diri Terpadu</span>
                 </div>
                 <h1 class="text-3xl sm:text-5xl font-extrabold tracking-tight leading-tight">
-                    Yayasan Pendidikan Islam <span class="text-emerald-300">YASPIA Grobogan</span>
+                    Yayasan Pejuang Islam Abdurrohman Ganjur<br> <span class="text-emerald-300">YASPIA Grobogan</span>
                 </h1>
                 <p class="text-gray-200 text-base sm:text-lg leading-relaxed">
                     {{ $yayasan->deskripsi ?? 'Membina generasi qurani, berkarakter unggul, dan berdaya saing tinggi melalui integrasi pendidikan jenjang MI, MTs, dan MA.' }}
@@ -32,73 +32,11 @@
                     </button>
                 </div>
 
-                <div class="flex flex-wrap gap-3 pt-2">
-                    <a href="{{ route('pengunjung.anggota') }}" class="inline-flex items-center px-4 py-2 rounded-xl text-xs font-semibold bg-white/10 hover:bg-white/20 text-white backdrop-blur-xs border border-white/20 transition">
-                        <i class="fa-solid fa-list mr-2 text-emerald-300"></i> Lihat Semua Anggota
-                    </a>
-                    <a href="{{ route('pengunjung.informasi') }}" class="inline-flex items-center px-4 py-2 rounded-xl text-xs font-semibold bg-white/10 hover:bg-white/20 text-white backdrop-blur-xs border border-white/20 transition">
-                        <i class="fa-solid fa-building-columns mr-2 text-emerald-300"></i> Profil Yayasan & Unit
-                    </a>
-                </div>
+                
             </div>
 
-            <!-- Hero Highlights Card -->
-            <div class="lg:col-span-5">
-                <div class="bg-white/95 backdrop-blur-md rounded-3xl p-6 sm:p-8 text-slate-800 shadow-2xl border border-white">
-                    <div class="flex items-center justify-between pb-4 border-b border-gray-100 mb-6">
-                        <div class="flex items-center space-x-3">
-                            <div class="w-10 h-10 rounded-xl bg-yaspia-100 text-yaspia-800 flex items-center justify-center text-lg font-bold">
-                                <i class="fa-solid fa-mosque"></i>
-                            </div>
-                            <div>
-                                <h3 class="font-extrabold text-gray-900 text-base">Portal Manajemen</h3>
-                                <p class="text-xs text-gray-500">Akses Masuk Berdasarkan Peran</p>
-                            </div>
-                        </div>
-                        <span class="text-[10px] font-bold uppercase tracking-wider bg-emerald-100 text-emerald-800 px-2 py-0.5 rounded-full">
-                            Online
-                        </span>
-                    </div>
+            
 
-                    <div class="grid grid-cols-2 gap-3 mb-6">
-                        <a href="{{ route('login', ['role' => 'siswa']) }}" class="p-3.5 rounded-xl border border-gray-200 hover:border-yaspia-500 hover:bg-yaspia-50/50 transition group flex flex-col items-center text-center">
-                            <div class="w-10 h-10 rounded-full bg-emerald-100 text-emerald-700 flex items-center justify-center text-base mb-2 group-hover:scale-110 transition">
-                                <i class="fa-solid fa-user-graduate"></i>
-                            </div>
-                            <span class="text-xs font-bold text-gray-800 block">Login Siswa</span>
-                            <span class="text-[10px] text-gray-500">Akses Data Diri</span>
-                        </a>
-
-                        <a href="{{ route('login', ['role' => 'guru']) }}" class="p-3.5 rounded-xl border border-gray-200 hover:border-yaspia-500 hover:bg-yaspia-50/50 transition group flex flex-col items-center text-center">
-                            <div class="w-10 h-10 rounded-full bg-teal-100 text-teal-700 flex items-center justify-center text-base mb-2 group-hover:scale-110 transition">
-                                <i class="fa-solid fa-chalkboard-user"></i>
-                            </div>
-                            <span class="text-xs font-bold text-gray-800 block">Login Guru</span>
-                            <span class="text-[10px] text-gray-500">Akses Data Diri</span>
-                        </a>
-
-                        <a href="{{ route('login', ['role' => 'admin_yayasan']) }}" class="p-3.5 rounded-xl border border-gray-200 hover:border-yaspia-500 hover:bg-yaspia-50/50 transition group flex flex-col items-center text-center">
-                            <div class="w-10 h-10 rounded-full bg-green-100 text-green-700 flex items-center justify-center text-base mb-2 group-hover:scale-110 transition">
-                                <i class="fa-solid fa-shield-halved"></i>
-                            </div>
-                            <span class="text-xs font-bold text-gray-800 block">Admin Yayasan</span>
-                            <span class="text-[10px] text-gray-500">Semua Unit</span>
-                        </a>
-
-                        <a href="{{ route('login', ['role' => 'admin_mi']) }}" class="p-3.5 rounded-xl border border-gray-200 hover:border-yaspia-500 hover:bg-yaspia-50/50 transition group flex flex-col items-center text-center">
-                            <div class="w-10 h-10 rounded-full bg-lime-100 text-lime-700 flex items-center justify-center text-base mb-2 group-hover:scale-110 transition">
-                                <i class="fa-solid fa-school"></i>
-                            </div>
-                            <span class="text-xs font-bold text-gray-800 block">Admin Unit</span>
-                            <span class="text-[10px] text-gray-500">MI, MTs, MA</span>
-                        </a>
-                    </div>
-
-                    <a href="{{ route('login') }}" class="w-full py-3 bg-yaspia-700 hover:bg-yaspia-800 text-white text-xs font-bold rounded-xl transition text-center flex items-center justify-center gap-2 shadow-sm">
-                        <i class="fa-solid fa-key"></i> Buka Halaman Login Lengkap
-                    </a>
-                </div>
-            </div>
         </div>
     </div>
 </section>
@@ -292,7 +230,7 @@
         <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
             <div>
                 <span class="text-xs font-bold uppercase tracking-wider text-yaspia-300">Sekretariat Yayasan</span>
-                <h3 class="text-2xl sm:text-3xl font-extrabold mt-2 tracking-tight">{{ $yayasan->nama_yayasan }}</h3>
+                <h3 class="text-2xl sm:text-3xl font-extrabold mt-2 tracking-tight">Yayasan Pejuang Islam Abdurrohman Ganjur</h3>
                 <p class="text-sm text-gray-200 mt-4 leading-relaxed">
                     Kami membuka layanan informasi, mutasi siswa, verifikasi data induk kesiswaan, serta pendaftaran santri baru untuk jenjang MI, MTs, dan MA.
                 </p>

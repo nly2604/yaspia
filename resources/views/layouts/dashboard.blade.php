@@ -79,11 +79,12 @@
                         <i class="fa-solid fa-bars text-lg"></i>
                     </button>
                     <a href="{{ route('home') }}" class="flex items-center space-x-2.5">
-                        <div class="w-9 h-9 rounded-lg bg-yaspia-700 flex items-center justify-center text-white text-lg shadow-sm">
-                            <i class="fa-solid fa-graduation-cap"></i>
+                        <div class="w-9 h-9 flex items-center justify-center">
+                        <img src="{{ asset('images/logo-yaspia.png') }}" alt="Logo YASPIA"
+                            class="w-full h-full object-contain">
                         </div>
                         <div class="hidden sm:block">
-                            <span class="text-sm font-extrabold tracking-tight text-yaspia-900 block leading-tight">YASPIA GROBOGAN</span>
+                            <span class="text-sm font-extrabold tracking-tight text-yaspia-900 block leading-tight">YASPIA</span>
                             <span class="text-[10px] text-gray-500 font-medium">Modul Manajemen Siswa</span>
                         </div>
                     </a>

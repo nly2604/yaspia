@@ -11,7 +11,7 @@
             </span>
             <h1 class="text-3xl sm:text-4xl font-extrabold tracking-tight">Informasi Yayasan YASPIA Grobogan</h1>
             <p class="text-gray-200 text-sm mt-3 leading-relaxed">
-                Mengenal lebih dekat Yayasan Pendidikan Islam Al-Hikmah (YASPIA) Grobogan, struktur unit pendidikan formal (MI, MTs, MA), serta komitmen pendidikan Islam terpadu.
+                Mengenal lebih dekat Yayasan Pejuang Islam Abdurrohman Ganjur (YASPIA) Grobogan, struktur unit pendidikan formal (MI, MTs, MA), serta komitmen pendidikan Islam terpadu.
             </p>
         </div>
     </div>
