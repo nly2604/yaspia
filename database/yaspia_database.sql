@@ -151,9 +151,39 @@ INSERT INTO `admin` (`id_admin`, `id_unit`, `id_akun`, `nama_admin`, `email`, `n
 INSERT INTO `guru` (`id_guru`, `id_unit`, `id_akun`, `NIP`, `nama_guru`, `email`, `no_hp`, `alamat`) VALUES
 (1, 1, 5, '198507152010011001', 'Ustadz Abdul Hakim, S.Pd.I', 'abdul.hakim@yaspia.org', '081298765401', 'Jl. Melati No. 5 RT 02/03, Kec. Grobogan'),
 (2, 2, 6, '198811202014022002', 'Ustadzah Dewi Sartika, M.Pd.', 'dewi.sartika@yaspia.org', '081298765402', 'Jl. Kenanga No. 12 RT 01/04, Purwodadi'),
-(3, 3, 7, '198203102008011003', 'Ustadz Drs. Mansyur Al-Baqir, M.Ag.', 'mansyur.baqir@yaspia.org', '081298765403', 'Jl. Mawar No. 08 RT 05/02, Kec. Toroh');
+(3, 3, 7, '198203102008011003', 'Ustadz Drs. Mansyur Al-Baqir, M.Ag.', 'mansyur.baqir@yaspia.org', '081298765403', 'Jl. Mawar No. 08 RT 05/02, Kec. Toroh'),
+(4, 1, NULL, '199207152017012005', 'Ustadzah Nur Aini, S.Pd.I', 'nur.aini.mi@yaspia.org', '081298765405', 'Alamat contoh, Kecamatan Grobogan, Kab. Grobogan'),
+(5, 2, NULL, '199305242018011006', 'Ahmad Rifa''i, S.Pd.', 'ahmad.rifai.mts@yaspia.org', '081298765406', 'Alamat contoh, Kecamatan Grobogan, Kab. Grobogan'),
+(6, 3, NULL, '199110172016012007', 'Ustadzah Dewi Kartika, M.Pd.', 'dewi.kartika.ma@yaspia.org', '081298765407', 'Alamat contoh, Kecamatan Grobogan, Kab. Grobogan');
 
 INSERT INTO `siswa` (`id_siswa`, `id_unit`, `id_akun`, `NIS`, `NISN`, `NIK`, `nama_siswa`, `tempat_lahir`, `tanggal_lahir`, `jenis_kelamin`, `agama`, `alamat`, `no_hp`, `foto`) VALUES
 (1, 1, 8, '202401001', '0123456781', '3315011203130001', 'Ahmad Zaki Pratama', 'Grobogan', '2013-05-14', 'Laki-laki', 'Islam', 'Dusun Krajan RT 02/RW 01, Desa Getasrejo, Grobogan', '082134567811', NULL),
 (2, 2, 9, '202402001', '0098765432', '3315011506100002', 'Fatimah Azzahra', 'Semarang', '2010-09-21', 'Perempuan', 'Islam', 'Jl. KH. Dahlan No. 4, Kel. Purwodadi, Kab. Grobogan', '082134567822', NULL),
-(3, 3, 10, '202403001', '0076543210', '3315012011070003', 'Muhammad Fajar Sidiq', 'Grobogan', '2007-11-10', 'Laki-laki', 'Islam', 'Jl. Veteran No. 30 RT 04/RW 05, Purwodadi, Grobogan', '082134567833', NULL);
+(3, 3, 10, '202403001', '0076543210', '3315012011070003', 'Muhammad Fajar Sidiq', 'Grobogan', '2007-11-10', 'Laki-laki', 'Islam', 'Jl. Veteran No. 30 RT 04/RW 05, Purwodadi, Grobogan', '082134567833', NULL),
+(4, 1, NULL, '202401002', '1000000002', '9999999999990002', 'Alya Putri Ramadhani', 'Grobogan', '2014-04-12', 'Perempuan', 'Islam', 'Alamat contoh, Kecamatan Grobogan, Kab. Grobogan', '080000000002', NULL),
+(5, 1, NULL, '202401003', '1000000003', '9999999999990003', 'Rizky Maulana', 'Purwodadi', '2014-07-23', 'Laki-laki', 'Islam', 'Alamat contoh, Kecamatan Purwodadi, Kab. Grobogan', '080000000003', NULL),
+(6, 1, NULL, '202401004', '1000000004', '9999999999990004', 'Nabila Safitri', 'Toroh', '2014-02-08', 'Perempuan', 'Islam', 'Alamat contoh, Kecamatan Toroh, Kab. Grobogan', '080000000004', NULL),
+(7, 1, NULL, '202401005', '1000000005', '9999999999990005', 'Fahri Alfarizi', 'Grobogan', '2014-11-16', 'Laki-laki', 'Islam', 'Alamat contoh, Kecamatan Grobogan, Kab. Grobogan', '080000000005', NULL),
+(8, 1, NULL, '202401006', '1000000006', '9999999999990006', 'Zahra Amalia', 'Geyer', '2014-06-03', 'Perempuan', 'Islam', 'Alamat contoh, Kecamatan Geyer, Kab. Grobogan', '080000000006', NULL),
+(9, 1, NULL, '202401007', '1000000007', '9999999999990007', 'Rafi Akbar Maulana', 'Purwodadi', '2014-09-27', 'Laki-laki', 'Islam', 'Alamat contoh, Kecamatan Purwodadi, Kab. Grobogan', '080000000007', NULL),
+(10, 1, NULL, '202401008', '1000000008', '9999999999990008', 'Salma Khairunnisa', 'Toroh', '2014-01-19', 'Perempuan', 'Islam', 'Alamat contoh, Kecamatan Toroh, Kab. Grobogan', '080000000008', NULL),
+(11, 1, NULL, '202401009', '1000000009', '9999999999990009', 'Dimas Arya Saputra', 'Grobogan', '2014-12-05', 'Laki-laki', 'Islam', 'Alamat contoh, Kecamatan Grobogan, Kab. Grobogan', '080000000009', NULL),
+(12, 1, NULL, '202401010', '1000000010', '9999999999990010', 'Intan Permata Sari', 'Geyer', '2014-03-30', 'Perempuan', 'Islam', 'Alamat contoh, Kecamatan Geyer, Kab. Grobogan', '080000000010', NULL),
+(13, 2, NULL, '202402002', '2000000002', '9999999999990002', 'Aditya Firmansyah', 'Grobogan', '2011-05-14', 'Laki-laki', 'Islam', 'Alamat contoh, Kecamatan Grobogan, Kab. Grobogan', '080000000002', NULL),
+(14, 2, NULL, '202402003', '2000000003', '9999999999990003', 'Putri Maharani', 'Purwodadi', '2011-08-21', 'Perempuan', 'Islam', 'Alamat contoh, Kecamatan Purwodadi, Kab. Grobogan', '080000000003', NULL),
+(15, 2, NULL, '202402004', '2000000004', '9999999999990004', 'Rangga Pratama', 'Toroh', '2011-03-09', 'Laki-laki', 'Islam', 'Alamat contoh, Kecamatan Toroh, Kab. Grobogan', '080000000004', NULL),
+(16, 2, NULL, '202402005', '2000000005', '9999999999990005', 'Nurul Aini', 'Grobogan', '2011-12-17', 'Perempuan', 'Islam', 'Alamat contoh, Kecamatan Grobogan, Kab. Grobogan', '080000000005', NULL),
+(17, 2, NULL, '202402006', '2000000006', '9999999999990006', 'Bagas Setiawan', 'Geyer', '2011-06-25', 'Laki-laki', 'Islam', 'Alamat contoh, Kecamatan Geyer, Kab. Grobogan', '080000000006', NULL),
+(18, 2, NULL, '202402007', '2000000007', '9999999999990007', 'Dinda Lestari', 'Purwodadi', '2011-10-02', 'Perempuan', 'Islam', 'Alamat contoh, Kecamatan Purwodadi, Kab. Grobogan', '080000000007', NULL),
+(19, 2, NULL, '202402008', '2000000008', '9999999999990008', 'Ilham Ramadhan', 'Toroh', '2011-01-28', 'Laki-laki', 'Islam', 'Alamat contoh, Kecamatan Toroh, Kab. Grobogan', '080000000008', NULL),
+(20, 2, NULL, '202402009', '2000000009', '9999999999990009', 'Siti Nurhaliza', 'Grobogan', '2011-04-11', 'Perempuan', 'Islam', 'Alamat contoh, Kecamatan Grobogan, Kab. Grobogan', '080000000009', NULL),
+(21, 2, NULL, '202402010', '2000000010', '9999999999990010', 'Fikri Hidayat', 'Geyer', '2011-09-06', 'Laki-laki', 'Islam', 'Alamat contoh, Kecamatan Geyer, Kab. Grobogan', '080000000010', NULL),
+(22, 3, NULL, '202403002', '0076543219', '3315012508070004', 'Aisyah Nur Aini', 'Kudus', '2007-08-25', 'Perempuan', 'Islam', 'Jl. Kartini No. 15, Kec. Grobogan, Kab. Grobogan', '082134567844', NULL),
+(23, 3, NULL, '202403003', '3000000003', '9999999999990003', 'Rizka Aprilia', 'Grobogan', '2008-04-18', 'Perempuan', 'Islam', 'Alamat contoh, Kecamatan Grobogan, Kab. Grobogan', '080000000003', NULL),
+(24, 3, NULL, '202403004', '3000000004', '9999999999990004', 'Ahmad Fauzan', 'Purwodadi', '2008-07-12', 'Laki-laki', 'Islam', 'Alamat contoh, Kecamatan Purwodadi, Kab. Grobogan', '080000000004', NULL),
+(25, 3, NULL, '202403005', '3000000005', '9999999999990005', 'Nadia Safira', 'Toroh', '2008-02-24', 'Perempuan', 'Islam', 'Alamat contoh, Kecamatan Toroh, Kab. Grobogan', '080000000005', NULL),
+(26, 3, NULL, '202403006', '3000000006', '9999999999990006', 'Rizal Firmansyah', 'Grobogan', '2008-11-03', 'Laki-laki', 'Islam', 'Alamat contoh, Kecamatan Grobogan, Kab. Grobogan', '080000000006', NULL),
+(27, 3, NULL, '202403007', '3000000007', '9999999999990007', 'Aulia Rahmawati', 'Geyer', '2008-06-15', 'Perempuan', 'Islam', 'Alamat contoh, Kecamatan Geyer, Kab. Grobogan', '080000000007', NULL),
+(28, 3, NULL, '202403008', '3000000008', '9999999999990008', 'Daffa Alfarizi', 'Purwodadi', '2008-09-29', 'Laki-laki', 'Islam', 'Alamat contoh, Kecamatan Purwodadi, Kab. Grobogan', '080000000008', NULL),
+(29, 3, NULL, '202403009', '3000000009', '9999999999990009', 'Maya Khairunnisa', 'Toroh', '2008-01-07', 'Perempuan', 'Islam', 'Alamat contoh, Kecamatan Toroh, Kab. Grobogan', '080000000009', NULL),
+(30, 3, NULL, '202403010', '3000000010', '9999999999990010', 'Arif Setiawan', 'Grobogan', '2008-12-20', 'Laki-laki', 'Islam', 'Alamat contoh, Kecamatan Grobogan, Kab. Grobogan', '080000000010', NULL);

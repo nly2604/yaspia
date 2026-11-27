@@ -5,7 +5,6 @@ namespace Database\Seeders;
 use App\Models\Admin;
 use App\Models\Akun;
 use App\Models\Guru;
-use App\Models\Siswa;
 use App\Models\UnitPendidikan;
 use App\Models\Yayasan;
 use Illuminate\Database\Seeder;
@@ -183,21 +182,6 @@ class YaspiaSeeder extends Seeder
             'role' => 'siswa',
             'status' => 'aktif',
         ]);
-        Siswa::create([
-            'id_unit' => $mi->id_unit,
-            'id_akun' => $akunSiswaMI->id_akun,
-            'NIS' => '202401001',
-            'NISN' => '0123456781',
-            'NIK' => '3315011203130001',
-            'nama_siswa' => 'Ahmad Zaki Pratama',
-            'tempat_lahir' => 'Grobogan',
-            'tanggal_lahir' => '2013-05-14',
-            'jenis_kelamin' => 'Laki-laki',
-            'agama' => 'Islam',
-            'alamat' => 'Dusun Krajan RT 02/RW 01, Desa Getasrejo, Kec. Grobogan',
-            'no_hp' => '082134567811',
-            'foto' => null,
-        ]);
 
         // Siswa MTs
         $akunSiswaMTs = Akun::create([
@@ -205,21 +189,6 @@ class YaspiaSeeder extends Seeder
             'password_hash' => $defaultPassword,
             'role' => 'siswa',
             'status' => 'aktif',
-        ]);
-        Siswa::create([
-            'id_unit' => $mts->id_unit,
-            'id_akun' => $akunSiswaMTs->id_akun,
-            'NIS' => '202402001',
-            'NISN' => '0098765432',
-            'NIK' => '3315011506100002',
-            'nama_siswa' => 'Fatimah Azzahra',
-            'tempat_lahir' => 'Semarang',
-            'tanggal_lahir' => '2010-09-21',
-            'jenis_kelamin' => 'Perempuan',
-            'agama' => 'Islam',
-            'alamat' => 'Jl. KH. Dahlan No. 4, Kel. Purwodadi, Kab. Grobogan',
-            'no_hp' => '082134567822',
-            'foto' => null,
         ]);
 
         // Siswa MA
@@ -229,21 +198,6 @@ class YaspiaSeeder extends Seeder
             'role' => 'siswa',
             'status' => 'aktif',
         ]);
-        Siswa::create([
-            'id_unit' => $ma->id_unit,
-            'id_akun' => $akunSiswaMA->id_akun,
-            'NIS' => '202403001',
-            'NISN' => '0076543210',
-            'NIK' => '3315012011070003',
-            'nama_siswa' => 'Muhammad Fajar Sidiq',
-            'tempat_lahir' => 'Grobogan',
-            'tanggal_lahir' => '2007-11-10',
-            'jenis_kelamin' => 'Laki-laki',
-            'agama' => 'Islam',
-            'alamat' => 'Jl. Veteran No. 30 RT 04/RW 05, Purwodadi, Grobogan',
-            'no_hp' => '082134567833',
-            'foto' => null,
-        ]);
 
         // Additional Siswa for complete data representation
         $akunSiswaMA2 = Akun::create([
@@ -252,20 +206,8 @@ class YaspiaSeeder extends Seeder
             'role' => 'siswa',
             'status' => 'aktif',
         ]);
-        Siswa::create([
-            'id_unit' => $ma->id_unit,
-            'id_akun' => $akunSiswaMA2->id_akun,
-            'NIS' => '202403002',
-            'NISN' => '0076543219',
-            'NIK' => '3315012508070004',
-            'nama_siswa' => 'Aisyah Nur Aini',
-            'tempat_lahir' => 'Kudus',
-            'tanggal_lahir' => '2007-08-25',
-            'jenis_kelamin' => 'Perempuan',
-            'agama' => 'Islam',
-            'alamat' => 'Jl. Kartini No. 15, Kec. Grobogan, Kab. Grobogan',
-            'no_hp' => '082134567844',
-            'foto' => null,
-        ]);
+
+        $this->call(SiswaSeeder::class);
+        $this->call(GuruSeeder::class);
     }
 }

@@ -5,6 +5,9 @@ namespace Tests\Feature;
 use App\Models\Akun;
 use App\Models\Guru;
 use App\Models\Siswa;
+use App\Models\UnitPendidikan;
+use Database\Seeders\GuruSeeder;
+use Database\Seeders\SiswaSeeder;
 use Database\Seeders\YaspiaSeeder;
 use Illuminate\Foundation\Testing\RefreshDatabase;
 use Tests\TestCase;
@@ -17,6 +20,28 @@ class YaspiaSystemTest extends TestCase
     {
         parent::setUp();
         $this->seed(YaspiaSeeder::class);
+    }
+
+    public function test_each_education_unit_has_ten_students(): void
+    {
+        $this->seed(SiswaSeeder::class);
+        $units = UnitPendidikan::withCount('siswa')->get();
+
+        $this->assertCount(3, $units);
+        foreach ($units as $unit) {
+            $this->assertSame(10, $unit->siswa_count, "Unit {$unit->nama_unit} should have 10 students.");
+        }
+    }
+
+    public function test_each_education_unit_has_two_teachers(): void
+    {
+        $this->seed(GuruSeeder::class);
+        $units = UnitPendidikan::withCount('guru')->get();
+
+        $this->assertCount(3, $units);
+        foreach ($units as $unit) {
+            $this->assertSame(2, $unit->guru_count, "Unit {$unit->nama_unit} should have 2 teachers.");
+        }
     }
 
     /**
